@@ -1,5 +1,6 @@
 # Musenatix
 
+> Repo ini adalah fork dari [fnatyx/musenatix](https://github.com/fnatyx/musenatix). Musenatix adalah aplikasi Android untuk mengelola beberapa akun Muse dalam satu tempat; kredit untuk karya aslinya milik upstream.
 ![Musenatix](musenatix.jpg)
 
 Semua akun Muse dalam satu tempat.
@@ -46,3 +47,4 @@ Unduh APK terbaru dari halaman Releases repo ini, lalu pasang di Android. Androi
 ## Catatan
 
 Musenatix membuka muse.ai di dalam slot akun masing-masing. Akun Muse disiapkan oleh pengguna sendiri.
+
